@@ -119,15 +119,15 @@ A collection of Python algorithm coursework tasks focused on computational probl
 | Operating Systems                             |         78% |
 | Web Development and Databases                 |         78% |
 | Embedded Systems Programming                  |         78% |
+| Advanced Databases                            |         72% |
 | Principles of Programming                     |         70% |
+| Professional Studies in Computing             |      68%.25 |
 | Advanced Algorithms                           |       65.5% |
 | Mobile Applications                           |      65.25% |
 | Digital Design                                |         64% |
 | Digital Systems Project / Final Year Project  |      61.25% |
 | Distributed & Enterprise Software Development |       59.8% |
 | Foundations of Computing                      |         57% |
-| Advanced Databases                            | In progress |
-| Professional Studies in Computing             | In progress |
 
 ---
 
